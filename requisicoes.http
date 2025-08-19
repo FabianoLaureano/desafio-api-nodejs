@@ -4,7 +4,7 @@ POST http://localhost:3333/courses
 Content-Type: application/json
 
 {
-  "title": "Curso de Java"
+  "title": "Curso 1"
 }
 
 ###
@@ -21,7 +21,8 @@ GET http://localhost:3333/courses
 
 ###
 
-GET http://localhost:3333/courses/ed08672b-d8cd-473c-b6fd-3b8c9ccb457d
+GET http://localhost:3333/courses/fd8a984b-1455-4e2e-a5c1-67a16d10c2c6
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ZTI4ZmUyNC00N2VlLTQ2NzEtODc2Ny04ZmMwMTQxZjE2NjAiLCJyb2xlIjoic3R1ZGVudCIsImlhdCI6MTc1NTYyNzAwOH0.WBkgD1DhN2wIvoDuskQK_ErYU0Y8dVNsDLvGebGfbWo
 
 ###
 
