@@ -22,3 +22,13 @@ GET http://localhost:3333/courses
 ###
 
 GET http://localhost:3333/courses/ed08672b-d8cd-473c-b6fd-3b8c9ccb457d
+
+###
+
+POST http://localhost:3333/sessions
+Content-Type: application/json
+
+{
+  "email": "Isabelly56@bol.com.br",
+  "password": "123456"
+}
